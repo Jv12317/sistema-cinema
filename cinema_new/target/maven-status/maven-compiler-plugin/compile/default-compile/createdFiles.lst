@@ -1,0 +1,5 @@
+br\com\cinema\util\Conexao.class
+br\com\cinema\main\Main.class
+br\com\cinema\dao\FilmeDAO.class
+br\com\cinema\model\Filme.class
+br\com\cinema\view\FilmeForm.class
