@@ -15,11 +15,11 @@ public class MainTelaSwing extends JFrame {
         add(new JLabel("Escolha uma tela:", SwingConstants.CENTER));
 
         JButton btnUsuario = new JButton("Usuário (console)");
-        btnUsuario.addActionListener(e -> JOptionPane.showMessageDialog(this, "Use MainSistema > opção 1 para menu Usuário.", "Aviso", JOptionPane.INFORMATION_MESSAGE));
+        btnUsuario.addActionListener(e -> SwingUtilities.invokeLater(() -> new UsuarioForm().setVisible(true)));
         add(btnUsuario);
 
         JButton btnCliente = new JButton("Cliente (console)");
-        btnCliente.addActionListener(e -> JOptionPane.showMessageDialog(this, "Use MainSistema > opção 2 para menu Cliente.", "Aviso", JOptionPane.INFORMATION_MESSAGE));
+        btnCliente.addActionListener(e -> SwingUtilities.invokeLater(() -> new ClienteForm().setVisible(true)));
         add(btnCliente);
 
         JButton btnFilme = new JButton("Filme (Swing)");
@@ -27,7 +27,7 @@ public class MainTelaSwing extends JFrame {
         add(btnFilme);
 
         JButton btnOutros = new JButton("Outros (console)");
-        btnOutros.addActionListener(e -> JOptionPane.showMessageDialog(this, "Use MainSistema para acessar demais menus (programação, sala, etc.).", "Aviso", JOptionPane.INFORMATION_MESSAGE));
+        btnOutros.addActionListener(e -> JOptionPane.showMessageDialog(this, "Em breve!", "Aviso", JOptionPane.INFORMATION_MESSAGE));
         add(btnOutros);
 
         JButton btnSair = new JButton("Sair");
